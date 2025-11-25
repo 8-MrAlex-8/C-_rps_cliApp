@@ -1,0 +1,7 @@
+C:\Users\Gilbert\source\repos\ROCKPAPERSCISSORS_Malto\ROCKPAPERSCISSORS_Malto\obj\Debug\ROCKPAPERSCISSORS_Malto.csproj.AssemblyReference.cache
+C:\Users\Gilbert\source\repos\ROCKPAPERSCISSORS_Malto\ROCKPAPERSCISSORS_Malto\obj\Debug\ROCKPAPERSCISSORS_Malto.csproj.CoreCompileInputs.cache
+C:\Users\Gilbert\source\repos\ROCKPAPERSCISSORS_Malto\ROCKPAPERSCISSORS_Malto\bin\Debug\ROCKPAPERSCISSORS_Malto.exe.config
+C:\Users\Gilbert\source\repos\ROCKPAPERSCISSORS_Malto\ROCKPAPERSCISSORS_Malto\bin\Debug\ROCKPAPERSCISSORS_Malto.exe
+C:\Users\Gilbert\source\repos\ROCKPAPERSCISSORS_Malto\ROCKPAPERSCISSORS_Malto\bin\Debug\ROCKPAPERSCISSORS_Malto.pdb
+C:\Users\Gilbert\source\repos\ROCKPAPERSCISSORS_Malto\ROCKPAPERSCISSORS_Malto\obj\Debug\ROCKPAPERSCISSORS_Malto.exe
+C:\Users\Gilbert\source\repos\ROCKPAPERSCISSORS_Malto\ROCKPAPERSCISSORS_Malto\obj\Debug\ROCKPAPERSCISSORS_Malto.pdb
